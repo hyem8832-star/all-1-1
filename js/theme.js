@@ -1,4 +1,4 @@
-// 화면이 그려지기 전에 저장된 테마를 먼저 적용해 깜빡임을 막는다.
+// main.js보다 먼저 실행되어 저장된 테마를 적용한다.
 // 저장된 값이 없으면 운영체제 설정(prefers-color-scheme)을 따른다.
 const THEME_KEY = "theme";
 

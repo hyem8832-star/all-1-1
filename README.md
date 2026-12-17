@@ -13,7 +13,7 @@ HTML5(시맨틱 마크업), CSS3(변수, Flexbox, Grid, 미디어 쿼리), JavaS
 ```
 index.html
 css/style.css
-js/theme.js      저장된 테마를 먼저 적용
+js/theme.js      저장된 테마 적용
 js/main.js       인터랙션, API, 폼 검증
 images/          작품 이미지
 screenshots/
